@@ -3,92 +3,197 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Crayon Tank – Torbyte</title>
-<meta name="description" content="Crayon Tank – Panzerschlachten in einer Buntstift-Welt.">
-<link rel="stylesheet" href="style.css">
+<title>Torbyte – Crayon Tank, die Panzerschlacht im Buntstift-Look</title>
+<meta name="description" content="Torbyte entwickelt Mobile Games. Crayon Tank: Top-Down-Panzerschlacht im Buntstift-Look. Lager bauen, 5 gegen 5 online kämpfen, aufrüsten. Bald für Android.">
+<link rel="canonical" href="https://www.torbyte.online/">
+<meta name="theme-color" content="#08080d">
+<meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1">
+
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Torbyte">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Crayon Tank – Panzerschlacht im Buntstift-Look">
+<meta property="og:description" content="Lager bauen, 5 gegen 5 online kämpfen, Panzer aufrüsten. Ein Spiel von Torbyte.">
+<meta property="og:url" content="https://www.torbyte.online/">
+<meta property="og:image" content="https://www.torbyte.online/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="/fonts/bangers.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/media/hero-poster.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="/css/site.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://www.torbyte.online/#org","name":"Torbyte","url":"https://www.torbyte.online/","logo":"https://www.torbyte.online/img/icon-512.png","email":"info@torbyte.online","founder":{"@type":"Person","name":"Torben-Julian Robers"},"address":{"@type":"PostalAddress","streetAddress":"Auf der Horst 9","postalCode":"32312","addressLocality":"Lübbecke","addressCountry":"DE"}},
+ {"@type":"WebSite","@id":"https://www.torbyte.online/#site","url":"https://www.torbyte.online/","name":"Torbyte","inLanguage":"de","publisher":{"@id":"https://www.torbyte.online/#org"}},
+ {"@type":"VideoGame","name":"Crayon Tank","description":"Top-Down-Panzerschlacht im Buntstift-Look: Lager bauen, 5 gegen 5 online, Panzer aufrüsten.","genre":["Action","Strategie"],"gamePlatform":"Android","applicationCategory":"Game","operatingSystem":"Android","image":"https://www.torbyte.online/img/og.jpg","publisher":{"@id":"https://www.torbyte.online/#org"},"inLanguage":"de","playMode":["SinglePlayer","MultiPlayer"]}
+]}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Zum Inhalt</a>
 
-<nav class="top">
-  <a class="tab" href="torbyte.html" aria-selected="false">Torbyte</a>
-  <a class="tab" href="./" aria-selected="true">Crayon Tank</a>
-</nav>
-
-<!-- ===== Crayon Tank ===== -->
-<main id="crayontank" class="page active">
-  <div class="wrap hero">
-    <span class="doodle" style="left:4%; top:40px">✏️</span>
-    <span class="doodle" style="right:6%; top:90px; animation-delay:-2s">💥</span>
-    <span class="doodle" style="left:10%; bottom:110px; animation-delay:-4s">⭐</span>
-    <h1><span>Crayon</span> <span>Tank</span></h1>
-    <p class="tagline">Panzer fahren. Basis bauen. Alles mit Buntstift gemalt.</p>
-    <a class="btn soon" href="#" onclick="return false">Bald bei Google Play!</a>
-    <p><span class="status"><span class="dot" id="dot"></span><span id="status-text">Server wird geprüft …</span></span></p>
-    <div class="road"><img class="tank" src="img/tank.png" alt=""></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Torbyte – Startseite"><img src="/img/icon-64.png" width="30" height="30" alt="">Torbyte</a>
+    <ul>
+      <li><a href="#clips">Clips</a></li>
+      <li><a href="#modi">Spielmodi</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#studio">Studio</a></li>
+    </ul>
+    <a class="btn main" href="#kontakt">Kontakt</a>
   </div>
+</header>
 
-  <section class="wrap">
-    <h2><span class="mark">So sieht's aus</span></h2>
-    <div class="gallery">
-      <figure class="photo" style="--r:-3deg"><img src="img/basis.jpg" alt="Die eigene Basis wird verteidigt" loading="lazy"><figcaption>Deine Basis</figcaption></figure>
-      <figure class="photo" style="--r:2deg"><img src="img/wald.jpg" alt="Panzer am Fluss im Wald" loading="lazy"><figcaption>Ab in den Wald</figcaption></figure>
-      <figure class="photo" style="--r:-1.5deg"><img src="img/wueste.jpg" alt="Wüstenwelt" loading="lazy"><figcaption>Heiße Wüste</figcaption></figure>
-      <figure class="photo" style="--r:3deg"><img src="img/eis.jpg" alt="Eiswelt" loading="lazy"><figcaption>Eiskalt</figcaption></figure>
-    </div>
-  </section>
+<main id="main">
 
-  <section class="wrap">
-    <h2><span class="mark">Was dich erwartet</span></h2>
-    <div class="features">
-      <div class="feat" style="--c:var(--red)"><span class="ico">🛡️</span><h3>Verteidigen</h3><p>Gegnerwellen rollen an. Mauern hoch, Türme bauen, durchhalten!</p></div>
-      <div class="feat" style="--c:var(--blue)"><span class="ico">🗺️</span><h3>Erkunden</h3><p>Wald, Wüste, Eis und Dungeons. Jede Welt sieht aus wie gemalt.</p></div>
-      <div class="feat" style="--c:var(--green)"><span class="ico">🔧</span><h3>Aufrüsten</h3><p>Schrott sammeln, Panzer verbessern, Level aufsteigen.</p></div>
-      <div class="feat" style="--c:var(--purple)"><span class="ico">👥</span><h3>Zusammen</h3><p>Alle spielen auf einem Server. Dein Fortschritt bleibt gespeichert.</p></div>
+<!-- ================= HERO ================= -->
+<section class="hero" style="padding-bottom:20px">
+  <div class="meteors" aria-hidden="true">
+    <span style="left:82%;animation-delay:0s"></span><span style="left:68%;animation-delay:2.4s"></span>
+    <span style="left:95%;animation-delay:4.1s"></span><span style="left:55%;animation-delay:5.6s"></span>
+  </div>
+  <div class="wrap">
+    <a class="pill rv" href="#modi"><b>Neu</b> 5 gegen 5 online · Bau-Modus · Server-geprüft <span aria-hidden="true">→</span></a>
+    <h1 class="display grad rv" style="--d:.05s">Crayon Tank</h1>
+    <p class="tag rv" style="--d:.1s">Panzer fahren. Lager bauen. Den Sieg holen.</p>
+    <p class="lead rv" style="--d:.15s">Eine Top-Down-Panzerschlacht in einer Welt, die aussieht wie mit Buntstiften gemalt. Schnell, bunt und knallhart fair: Jeder Treffer wird auf dem Server entschieden.</p>
+    <div class="cta rv" style="--d:.2s">
+      <a class="btn main" href="#clips" data-fire>💥 Feuer frei</a>
+      <span class="btn" role="link" aria-disabled="true" title="Der Start im Play Store folgt in Kürze">Bald bei Google Play</span>
     </div>
-  </section>
+
+    <div class="frame rv" style="--d:.25s">
+      <div class="shot">
+        <video muted loop playsinline preload="none" poster="/media/hero-poster.webp" data-src="/media/hero.mp4" width="1280" height="720" aria-label="Spielszenen aus Crayon Tank: Schüsse, Explosionen, Sieg"></video>
+        <span class="cap"><i class="rec"></i>Echtes Gameplay</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div>
+  <span>5 gegen 5 online</span><span>Bau-Modus</span><span>Desert Defense</span><span>Waldversteck</span><span>Burgkampf</span><span>Flammenwerfer</span><span>Frostkanone</span><span>Laser</span><span>Granatwerfer</span><span>Buntstift-Look</span><span>Server-geprüft</span><span>Für Android</span>
+  <span>5 gegen 5 online</span><span>Bau-Modus</span><span>Desert Defense</span><span>Waldversteck</span><span>Burgkampf</span><span>Flammenwerfer</span><span>Frostkanone</span><span>Laser</span><span>Granatwerfer</span><span>Buntstift-Look</span><span>Server-geprüft</span><span>Für Android</span>
+</div></div>
+
+<!-- ================= CLIPS ================= -->
+<section id="clips">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Feuer frei</span><h2>Action, die man sieht.</h2><p class="lead">Kurze Ausschnitte direkt aus dem Spiel: Schüsse, Explosionen, Zerstörung und der Moment des Sieges.</p></div>
+    <div class="clips">
+      <figure class="clip rv" style="margin:0"><video muted loop playsinline preload="none" poster="/media/clip-feuer-poster.webp" data-src="/media/clip-feuer.mp4" width="960" height="540" aria-label="Clip: Feuergefecht"></video><figcaption class="t"><b>Feuer frei!</b><small>Kugelhagel auf offenem Feld</small></figcaption></figure>
+      <figure class="clip rv" style="margin:0;--d:.08s"><video muted loop playsinline preload="none" poster="/media/clip-zerstoerung-poster.webp" data-src="/media/clip-zerstoerung.mp4" width="960" height="540" aria-label="Clip: Zerstörung"></video><figcaption class="t"><b>Alles kaputt.</b><small>Explosionen, Trümmer, Rauch</small></figcaption></figure>
+      <figure class="clip rv" style="margin:0"><video muted loop playsinline preload="none" poster="/media/clip-burg-poster.webp" data-src="/media/clip-burg.mp4" width="960" height="540" aria-label="Clip: Gegnerwelle greift die Basis an"></video><figcaption class="t"><b>Umzingelt!</b><small>Gegnerwellen an der Basis</small></figcaption></figure>
+      <figure class="clip rv" style="margin:0;--d:.08s"><video muted loop playsinline preload="none" poster="/media/clip-sieg-poster.webp" data-src="/media/clip-sieg.mp4" width="960" height="540" aria-label="Clip: Sieg"></video><figcaption class="t"><b>Sieg!</b><small>Der Moment, auf den es ankommt</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MODI ================= -->
+<section id="modi" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Spielmodi</span><h2>Vier Wege, zu gewinnen.</h2><p class="lead">Ob Teamschlacht, Basisbau oder Verteidigung: Jeder Modus hat eigene Regeln, aber dasselbe Gefühl, wenn es knallt.</p></div>
+    <div class="modes">
+      <div class="mode rv" style="--c:var(--r)"><div class="n">5v5</div><h3>Deathmatch</h3><p>Zwei Teams, zehn Panzer. Wer zuletzt noch rollt, gewinnt – online oder mit Bots.</p></div>
+      <div class="mode rv" style="--c:var(--y);--d:.06s"><div class="n">5v5</div><h3>Baumodus</h3><p>Mauern, Türme und Fabriken hochziehen, dann die gegnerische Burg stürmen.</p></div>
+      <div class="mode rv" style="--c:var(--b);--d:.12s"><div class="n">TD</div><h3>Desert Defense</h3><p>Gegnerwellen rollen an. Türme bauen, Radar nutzen, durchhalten.</p></div>
+      <div class="mode rv" style="--c:var(--g);--d:.18s"><div class="n">1v1</div><h3>Waldversteck</h3><p>Nebel, Nacht und Tarnung. Baue ein Lager, finde die gegnerische Flagge.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="features" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Features</span><h2>Gebaut für schnelle Runden.</h2><p class="lead">Was Crayon Tank besonders macht – von der Optik bis zur Technik dahinter.</p></div>
+    <div class="bento">
+      <div class="card beam wide s4 rv">
+        <div><div class="ic" style="--c:var(--y)">✏️</div><h3>Eine Welt wie gemalt</h3><p>Prozedurale Voxel-Landschaften mit Buntstift- und Bleistift-Look: dicke Konturen, satte Farben, Schraffur. Jede Karte sieht anders aus, jeder Panzer hat Charakter.</p></div>
+        <img src="/img/feature-graphic.jpg" width="1024" height="500" alt="Crayon Tank: Panzer, Flammen und Frost im Buntstift-Stil" loading="lazy">
+      </div>
+      <div class="card s2 rv" style="--d:.06s"><div class="ic" style="--c:var(--r)">🎯</div><h3>Fair, weil Server-geprüft</h3><p>Online-Matches rechnet der Server. Käufe und Belohnungen werden geprüft. Schummeln lohnt sich nicht.</p></div>
+      <div class="card s2 rv"><div class="ic" style="--c:var(--b)">🔧</div><h3>Panzer aufrüsten</h3><p>Jeder Panzer hat seinen eigenen Turm, eigene Upgrades und bis zu 30 Level. Sammle Metall, kauf neue Modelle.</p></div>
+      <div class="card s2 rv" style="--d:.06s"><div class="ic" style="--c:var(--g)">🏗️</div><h3>Bauen &amp; verteidigen</h3><p>Mauern, Minen, Fabriken, Kanonen- und Laser-Türme: Dein Lager, deine Regeln.</p></div>
+      <div class="card s2 rv" style="--d:.12s"><div class="ic" style="--c:var(--p)">📱</div><h3>Für Touch gemacht</h3><p>Zwei Steuerschemata, frei anpassbares Layout, flüssig auch auf Handys der Mittelklasse.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section style="padding:20px 0 40px">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat rv"><b><span data-n="10">10</span></b><span>Spieler pro Online-Match</span></div>
+      <div class="stat rv" style="--d:.06s"><b><span data-n="8">8</span></b><span>Panzer mit eigener Waffe</span></div>
+      <div class="stat rv" style="--d:.12s"><b><span data-n="30">30</span></b><span>Level je Panzer</span></div>
+      <div class="stat rv" style="--d:.18s"><b><span data-n="0">0</span></b><span>Cookies auf dieser Seite</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STUDIO ================= -->
+<section id="studio">
+  <div class="wrap studio">
+    <div class="rv">
+      <span class="eyebrow">Das Studio</span>
+      <h2 style="font-size:clamp(2rem,5vw,3.1rem);margin:10px 0 14px">Torbyte baut Spiele, die sich sofort gut anfühlen.</h2>
+      <p class="lead">Torbyte ist ein unabhängiges Spielestudio aus Lübbecke (NRW). Wir entwickeln Mobile Games mit eigener Technik – von der Grafik über das Netzwerk bis zum Server – und legen Wert auf Tempo, Look und faire Spielregeln.</p>
+      <ul>
+        <li><span><b>Eigene Technik.</b> Godot-basierte Engine-Erweiterungen, eigener Match-Server, geprüfte Spielstände.</span></li>
+        <li><span><b>Faires Geschäftsmodell.</b> Freiwillige Belohnungs-Werbung, keine Pflicht-Anzeigen mitten im Spiel.</span></li>
+        <li><span><b>Datensparsam.</b> Konto nur mit Name und Passwort, jederzeit in der App löschbar.</span></li>
+        <li><span><b>Offen für Zusammenarbeit.</b> Publisher, Werbepartner, Presse und Creator: Schreib uns.</span></li>
+      </ul>
+    </div>
+    <div class="press rv" style="--d:.1s">
+      <span class="eyebrow">Presse-Material</span>
+      <a class="dl" href="/img/icon-512.png" download><img src="/img/icon-64.png" width="64" height="64" alt="" loading="lazy"><span><b>App-Icon</b><small>PNG · 512 × 512</small></span></a>
+      <a class="dl" href="/img/feature-graphic.jpg" download><img src="/img/thumb-fg.jpg" width="64" height="64" alt="" loading="lazy"><span><b>Feature-Grafik</b><small>JPG · 1024 × 500</small></span></a>
+      <a class="dl" href="/media/hero.mp4" download><img src="/media/hero-poster.webp" width="64" height="64" alt="" loading="lazy"><span><b>Gameplay-Clip</b><small>MP4 · ohne Ton</small></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section id="kontakt" style="padding-top:20px">
+  <div class="wrap">
+    <div class="final rv">
+      <h2 class="display grad">Bereit für die Schlacht?</h2>
+      <p class="lead" style="margin:0 auto 28px">Crayon Tank erscheint bald für Android. Für Kooperationen, Presse und Werbepartnerschaften erreichst du uns direkt.</p>
+      <div class="cta">
+        <a class="btn main" href="mailto:info@torbyte.online">✉️ info@torbyte.online</a>
+        <a class="btn" href="/datenschutz.html">Datenschutz im Spiel</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer>
-  <div class="counter" id="counter">Du bist der <b id="count">…</b> Besucher!</div>
-  <div class="links">
-    <a class="linkbtn" href="datenschutz.html">Datenschutzerklärung</a>
-    <a class="linkbtn" href="impressum.html">Impressum</a>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><img src="/img/icon-64.png" width="30" height="30" alt="">Torbyte</a>
+      <p style="margin:10px 0 0">Torben-Julian Robers · Lübbecke<br>© 2026 Torbyte. Alle Rechte vorbehalten.</p>
+    </div>
+    <nav aria-label="Rechtliches">
+      <a href="/datenschutz.html">Datenschutz</a>
+      <a href="/agb.html">Nutzungsbedingungen (AGB)</a>
+      <a href="/impressum.html">Impressum</a>
+      <a href="mailto:info@torbyte.online">Kontakt</a>
+    </nav>
   </div>
-  <div>Copyright © 2026 - 2026 · All rights reserved</div>
 </footer>
 
-<div class="lightbox" id="lightbox"><img alt=""></div>
-
-<script>
-  // Address of the small counter/status service on the VPS (see ANLEITUNG.md).
-  // Leave empty until the VPS runs it.
-  const STATUS_URL = "";
-
-  // lightbox
-  const lb = document.getElementById("lightbox");
-  document.querySelectorAll(".photo img").forEach(img =>
-    img.addEventListener("click", () => { lb.querySelector("img").src = img.src; lb.classList.add("open"); }));
-  lb.addEventListener("click", () => lb.classList.remove("open"));
-
-  // counter + server status (no cookies, nothing stored in the browser)
-  const dot = document.getElementById("dot"), statusText = document.getElementById("status-text");
-  function setStatus(online, players) {
-    dot.className = "dot " + (online ? "on" : "off");
-    statusText.textContent = online
-      ? "Server online" + (players != null ? " · " + players + " Spieler" : "")
-      : "Server offline";
-  }
-  async function poll(count) {
-    if (!STATUS_URL) { setStatus(false); statusText.textContent = "Server-Status kommt bald"; return; }
-    try {
-      const r = await fetch(STATUS_URL + (count ? "?visit=1" : ""), { cache: "no-store" });
-      const s = await r.json();
-      setStatus(s.online, s.players);
-      if (s.visits != null) document.getElementById("count").textContent = s.visits.toLocaleString("de-DE");
-    } catch (e) { setStatus(false); }
-  }
-  poll(true);
-  setInterval(() => poll(false), 30000);
-</script>
+<script src="/js/site.js" defer></script>
 </body>
 </html>
